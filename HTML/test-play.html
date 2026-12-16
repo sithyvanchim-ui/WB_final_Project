@@ -53,80 +53,61 @@
 
     <main class="tp-main" id="test-main">
       <div class="tp-layout">
+        <aside class="tp-side-column" aria-label="ព័ត៌មានតេស្ត">
+          <nav class="tp-question-column" aria-labelledby="question-column-title">
+            <p class="tp-question-column__title" id="question-column-title">បញ្ជីសំណួរ</p>
+            <div class="tp-question-column__list" id="test-question-list"></div>
+          </nav>
+
+          <div class="tp-timer" aria-labelledby="timer-title">
+            <div class="tp-timer__head">
+              <img src="../IMG/icon-clock.svg" width="14" height="14" alt="">
+              <p class="tp-timer__title" id="timer-title">ពេលវេលានៅសល់</p>
+            </div>
+            <p class="tp-timer__time" aria-label="១៥ នាទី">15:00</p>
+            <span class="tp-timer__bar" aria-hidden="true"></span>
+            <p class="tp-timer__total">រយៈពេលសរុប ១៥ នាទី</p>
+          </div>
+        </aside>
+
         <section class="tp-card" aria-labelledby="test-title">
           <header class="tp-card__head">
             <div>
               <p class="tp-card__eyebrow">EXERCISE TEST</p>
               <h1 class="tp-card__title" id="test-title">លីមីតនៃអនុគមន៍</h1>
             </div>
-            <span class="tp-card__progress">សំណួរទី ១ នៃ ១០</span>
+            <span class="tp-card__progress" id="test-progress">សំណួរទី ១ នៃ ៨</span>
           </header>
+          <div class="tp-progress" aria-hidden="true"><span id="test-progress-bar"></span></div>
 
           <div class="tp-card__body">
-            <h2 class="tp-question">ចូរគណនាលីមីតខាងក្រោម៖</h2>
+            <h2 class="tp-question" id="test-question">ចូរគណនាលីមីតខាងក្រោម៖</h2>
 
-            <div class="tp-formula" role="img" aria-label="lim ដែល x ខិតទៅ 4 នៃ (x² − 16) ចែកនឹង (x − 4)">
-              <p class="tp-formula__lim" aria-hidden="true">lim<span>x → 4</span></p>
-              <p class="tp-formula__frac" aria-hidden="true">
-                <span>x² − 16</span>
-                <span>x − 4</span>
-              </p>
-            </div>
+            <div class="tp-formula" id="test-formula" role="img"></div>
 
             <p class="tp-label" id="options-label">ជ្រើសរើសចម្លើយមួយ</p>
 
-            <fieldset class="tp-options" aria-labelledby="options-label">
+            <fieldset class="tp-options" id="test-options" aria-labelledby="options-label">
               <legend class="visually-hidden">ចម្លើយ</legend>
-              <label class="tp-option">
-                <input class="tp-option__input" type="radio" name="answer" value="A">
-                <span class="tp-option__key">A</span>
-                <span class="tp-option__text">4</span>
-                <span class="tp-option__dot" aria-hidden="true"></span>
-              </label>
-              <label class="tp-option">
-                <input class="tp-option__input" type="radio" name="answer" value="B">
-                <span class="tp-option__key">B</span>
-                <span class="tp-option__text">8</span>
-                <span class="tp-option__dot" aria-hidden="true"></span>
-              </label>
-              <label class="tp-option">
-                <input class="tp-option__input" type="radio" name="answer" value="C">
-                <span class="tp-option__key">C</span>
-                <span class="tp-option__text">12</span>
-                <span class="tp-option__dot" aria-hidden="true"></span>
-              </label>
-              <label class="tp-option">
-                <input class="tp-option__input" type="radio" name="answer" value="D">
-                <span class="tp-option__key">D</span>
-                <span class="tp-option__text">16</span>
-                <span class="tp-option__dot" aria-hidden="true"></span>
-              </label>
             </fieldset>
+
+            <div class="tp-result" id="test-result" hidden></div>
           </div>
 
           <footer class="tp-card__foot">
-            <button class="tp-btn tp-btn--ghost" type="button">
+            <button class="tp-btn tp-btn--ghost" type="button" id="test-back">
               <img src="../IMG/icon-arrow-ink.svg" width="12" height="12" alt="">
               <span>ថយក្រោយ</span>
             </button>
-            <button class="tp-btn tp-btn--primary" type="button">
+            <button class="tp-btn tp-btn--primary" type="button" id="test-next">
               <span>បន្ទាប់</span>
               <img src="../IMG/icon-arrow-light.svg" width="12" height="12" alt="">
             </button>
           </footer>
         </section>
-
-        <aside class="tp-timer" aria-labelledby="timer-title">
-          <div class="tp-timer__head">
-            <img src="../IMG/icon-clock.svg" width="14" height="14" alt="">
-            <p class="tp-timer__title" id="timer-title">ពេលវេលានៅសល់</p>
-          </div>
-          <p class="tp-timer__time" aria-label="១៥ នាទី">15:00</p>
-          <span class="tp-timer__bar" aria-hidden="true"></span>
-          <p class="tp-timer__total">រយៈពេលសរុប ១៥ នាទី</p>
-        </aside>
       </div>
     </main>
   </div>
+  <script src="../JS/test-play.js"></script>
 </body>
 </html>

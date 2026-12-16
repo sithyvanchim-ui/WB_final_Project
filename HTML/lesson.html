@@ -41,9 +41,27 @@
         <p class="lp-side__chapter"><span>I.</span> លីមីត</p>
         <ul class="lp-side__list" role="list">
           <li>
-            <a class="lp-side__item lp-side__item--active" href="lesson.html" aria-current="page">
+            <a class="lp-side__item lp-side__item--active" href="#limit-concept" aria-current="page">
               <span class="lp-side__num">1.1</span>
               <span>លីមីតនៃអនុគមន៍</span>
+            </a>
+          </li>
+          <li>
+            <a class="lp-side__item" href="#indeterminate-zero">
+              <span class="lp-side__num">1.2</span>
+              <span>ទម្រង់ 0/0</span>
+            </a>
+          </li>
+          <li>
+            <a class="lp-side__item" href="#limits-infinity">
+              <span class="lp-side__num">1.3</span>
+              <span>លីមីតនៅ ±∞</span>
+            </a>
+          </li>
+          <li>
+            <a class="lp-side__item" href="#practice">
+              <span class="lp-side__num">⌘</span>
+              <span>លំហាត់អនុវត្តន៍</span>
             </a>
           </li>
         </ul>
@@ -78,6 +96,139 @@
           </figure>
         </div>
       </section>
+
+      <article class="lp-content" aria-label="មាតិកាមេរៀនលីមីត">
+        <section class="lp-section" id="limit-concept">
+          <p class="lp-section__kicker">១.១</p>
+          <h2 class="lp-section__title">លីមីតនៃអនុគមន៍</h2>
+          <p>
+            ធៀបនឹងក្រាហ្វ និយាយថា <strong>l</strong> ជាតម្លៃលីមីតនៃអនុគមន៍
+            <strong>f(x)</strong> នៅពេល <strong>x ខិតទៅ a</strong> ប្រសិនបើតម្លៃ
+            <strong>f(x)</strong> ខិតទៅ <strong>l</strong> នៅពេល <strong>x</strong> ខិតទៅ
+            <strong>a</strong> ទាំងពីរផ្នែក។ សរសេរថា៖
+          </p>
+          <div class="lp-formula">
+            lim f(x) = l <span>នៅពេល x → a</span>
+          </div>
+          <p>
+            តម្លៃលីមីតអាចមានទោះបី <strong>x = a</strong> មិនស្ថិតនៅក្នុងដែនកំណត់
+            របស់អនុគមន៍ក៏ដោយ។ ឧទាហរណ៍៖
+          </p>
+          <div class="lp-worked">
+            <p class="lp-worked__title">ឧទាហរណ៍</p>
+            <div class="lp-formula">lim (x² − 4)/(x − 2) = lim (x + 2) = 4 <span>នៅពេល x → 2 និង x ≠ 2</span></div>
+            <p>ព្រោះ x ≠ 2 យើងអាចសម្រួល (x² − 4)/(x − 2) = x + 2។</p>
+          </div>
+        </section>
+
+        <section class="lp-section" id="special-limits">
+          
+          <h2 class="lp-section__title">លីមីតពិសេស</h2>
+
+          <div class="lp-subsection" id="indeterminate-zero">
+            <p class="lp-subsection__num">១.២</p>
+            <h3>លីមីតនៃអនុគមន៍ជាទម្រង់ 0/0</h3>
+            <p>
+              នៅពេលដាក់ x = a និងទទួលបានទម្រង់ 0/0 ត្រូវសម្រួលអនុគមន៍ជាមុន។
+              ការរំលាយជាផលគុណ ឬការរួមបញ្ចប់ជាមធ្យោបាយសំខាន់ដើម្បីបំបាត់ទម្រង់មិនកំណត់។
+            </p>
+
+            <div class="lp-worked">
+              <p class="lp-worked__title">ឧទាហរណ៍ទី ១</p>
+              <div class="lp-formula">lim (x³ − 8)/(x − 2) <span>នៅពេល x → 2</span></div>
+              <p>
+                (x³ − 8) = (x − 2)(x² + 2x + 4) ដូចនេះ៖<br>
+                lim (x³ − 8)/(x − 2) = lim (x² + 2x + 4) = 12
+              </p>
+            </div>
+
+            <div class="lp-worked">
+              <p class="lp-worked__title">ឧទាហរណ៍ទី ២</p>
+              <div class="lp-formula">lim (√x − 2)/(x − 4) <span>នៅពេល x → 4</span></div>
+              <p>
+                គុណនឹងការរួមបញ្ចប់ <strong>(√x + 2)/(√x + 2)</strong>៖<br>
+                lim (√x − 2)/(x − 4)
+                = lim 1/(√x + 2) = 1/4
+              </p>
+            </div>
+
+            <div class="lp-note">
+              <strong>វិធីសាមញ្ញ៖</strong> បំបែកជាផលគុណ ប្រើការរួមបញ្ចប់ជាមួយអរូបី
+              ឬបំបែកអនុគមន៍សមីការ សិនមុនដាក់តម្លៃ a។
+            </div>
+          </div>
+
+          <div class="lp-subsection" id="limits-infinity">
+            <p class="lp-subsection__num">១.៣</p>
+            <h3>លីមីតនៃអនុគមន៍នៅ ±∞</h3>
+            <p>
+              ក្នុងការគណនាលីមីតនៅអនន្ត យើងបែងចែកភាគបែង និងភាគចែកដោយ
+              <strong>x<sup>n</sup></strong> ដែល n ជាអនុគមន៍ខ្ពស់បំផុត។
+            </p>
+
+            <div class="lp-worked">
+              <p class="lp-worked__title">ឧទាហរណ៍ទី ១</p>
+              <div class="lp-formula">lim (x³ + x)/(x⁴ − 3x² + 1) <span>នៅពេល x → +∞</span></div>
+              <p>
+                បែងចែកលេខ និងភាគដោយ x⁴៖
+              </p>
+              <div class="lp-formula">lim (1/x + 1/x³)/(1 − 3/x² + 1/x⁴) = 0/1 = 0</div>
+            </div>
+
+            <div class="lp-worked">
+              <p class="lp-worked__title">ឧទាហរណ៍ទី ២</p>
+              <div class="lp-formula">lim (x² − x + 5)/(√(x⁴ + 3x²)) <span>នៅពេល x → −∞</span></div>
+              <p>ចែកទាំងភាគបែង និងភាគចែកដោយ x² ហើយសម្គាល់ថា |x| = −x នៅពេល x → −∞។</p>
+              <div class="lp-formula">តម្លៃលីមីត = −1</div>
+            </div>
+
+            <div class="lp-note">
+              <strong>ចំណាំ៖</strong> លីមីតនៃអនុគមន៍ខាងក្រៅអាចនាំទៅរក
+              តម្លៃ <strong>+∞</strong>, <strong>−∞</strong> ឬ <strong>0</strong>
+              ហើយអាចមិនមានលីមីតផងដែរ។
+            </div>
+          </div>
+        </section>
+
+        <section class="lp-section lp-practice" id="practice">
+          <p class="lp-section__kicker">លំហាត់</p>
+          <h2 class="lp-section__title">អនុវត្តន៍</h2>
+          <ol>
+            <li>
+              <p>គណនា lim (x³ + 3x² + 2x)/(x² − x − 6) នៅពេល x → −2។</p>
+              <details>
+                <summary>មើលដំណោះស្រាយ</summary>
+                <p>សម្រួលឌីណូមីណេទ និងភាគបែង ហើយដាក់ x = −2។</p>
+                <div class="lp-formula">ចម្លើយ = 0</div>
+              </details>
+            </li>
+            <li>
+              <p>គណនា lim (8x³ − 1)/(6x² − 5x + 1) នៅពេល x → 1/2។</p>
+              <details>
+                <summary>មើលដំណោះស្រាយ</summary>
+                <p>រំលាយភាគបែងជាចំនួនរាង 8x³ − 1 = (2x − 1)(4x² + 2x + 1) និងភាគចែកជាកត្តា (2x − 1)(3x − 1)។</p>
+                <div class="lp-formula">ចម្លើយ = 3</div>
+              </details>
+            </li>
+            <li>
+              <p>គណនា lim (x³ − x² + x − 1)/(x − 1) នៅពេល x → 1។</p>
+              <details>
+                <summary>មើលដំណោះស្រាយ</summary>
+                <div class="lp-formula">x³ − x² + x − 1 = (x − 1)(x² + 1)</div>
+                <div class="lp-formula">ចម្លើយ = 2</div>
+              </details>
+            </li>
+            <li>
+              <p>គណនា lim (√(x² + x + 1) − 1)/x នៅពេល x → 0។</p>
+              <details>
+                <summary>មើលដំណោះស្រាយ</summary>
+                <p>គុណនឹងការរួមបញ្ចប់ និងសម្រួលទម្រង់ 0/0។</p>
+                <div class="lp-formula">ចម្លើយ = 1/2</div>
+              </details>
+            </li>
+          </ol>
+        </section>
+      </article>
 
       <section class="lp-quiz" aria-labelledby="quiz-title">
         <div class="lp-quiz__head">

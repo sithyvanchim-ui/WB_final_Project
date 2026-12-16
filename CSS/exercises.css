@@ -241,6 +241,163 @@
   transform: none;
 }
 
+/* ---------- Dedicated math exercise page styles are in CSS/math-exercise.css ---------- */
+/* .math-exercise-page .math-exercise-hero {
+  margin-top: 18px;
+  padding: 25px 30px 23px;
+  border-radius: 18px;
+  background-color: #183d35;
+  color: #fffbe8;
+}
+
+.math-exercise-hero__back {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 14px;
+  color: #c8dda8;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.math-exercise-hero__back:hover {
+  text-decoration: underline;
+}
+
+.math-exercise-hero__back span {
+  font-family: var(--font-latin);
+}
+
+.math-exercise-hero__eyebrow {
+  color: #c8dda8;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.math-exercise-hero__title {
+  margin-top: 3px;
+  color: #fffbe8;
+  font-size: 2rem;
+  line-height: 1.25;
+}
+
+.math-exercise-hero__lead {
+  margin-top: 7px;
+  color: #b4c4b2;
+  font-size: 0.86rem;
+}
+
+.math-exercises--standalone {
+  scroll-margin-top: 20px;
+  margin-top: 16px;
+  padding: 20px;
+  border: 1px solid #dde3cf;
+  border-radius: 18px;
+  background: linear-gradient(145deg, #eef1df 0%, #e7ecd9 100%);
+}
+
+.math-exercises--standalone .math-exercises__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid rgba(24, 61, 53, 0.11);
+}
+
+.math-exercises--standalone .math-exercises__eyebrow {
+  color: #71815e;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.math-exercises--standalone .math-exercises__title {
+  margin-top: 2px;
+  font-size: 1.45rem;
+  line-height: 1.35;
+}
+
+.math-exercises--standalone .math-exercises__count {
+  flex: none;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background-color: #d9e2c3;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.math-exercises--standalone .math-exercises__list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 14px;
+  padding: 0;
+  counter-reset: math-question;
+  list-style: none;
+}
+
+.math-exercises--standalone .math-exercise {
+  min-width: 0;
+  padding: 15px;
+  border: 1px solid #e0e4d4;
+  border-radius: 12px;
+  background-color: #fffef8;
+  counter-increment: math-question;
+}
+
+.math-exercises--standalone .math-exercise h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--ink);
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+
+.math-exercises--standalone .math-exercise h3::before {
+  content: counter(math-question, decimal-leading-zero);
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: #e7edda;
+  font-family: var(--font-latin);
+  font-size: 0.68rem;
+  font-weight: 700;
+}
+
+.math-exercises--standalone .math-exercise > p,
+.math-exercises--standalone .math-exercise__parts {
+  margin-top: 9px;
+  color: #3e5a50;
+  font-family: var(--font-latin);
+  font-size: 0.82rem;
+  line-height: 1.65;
+}
+
+.math-exercises--standalone .math-exercise__parts {
+  display: grid;
+  gap: 7px;
+}
+
+.math-exercises--standalone .math-exercise__parts p {
+  padding: 8px 9px;
+  border-radius: 8px;
+  background-color: #f7f8ef;
+  overflow-wrap: anywhere;
+}
+
+.math-exercises--standalone .math-exercise__parts span,
+.math-exercises--standalone .math-exercise > p span {
+  color: var(--muted);
+  font-size: 0.68rem;
+  white-space: nowrap;
+}
+
+*/
 /* ---------- Responsive ---------- */
 @media (max-width: 900px) {
   .exercise-hero {
@@ -266,6 +423,7 @@
   .subject-page .lesson-card--biology .lesson-card__art {
     width: 104px;
   }
+
 }
 
 @media (max-width: 640px) {
@@ -345,4 +503,5 @@
     height: auto;
     min-height: 120px;
   }
+
 }

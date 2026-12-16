@@ -323,6 +323,145 @@
   white-space: nowrap;
 }
 
+/* ---------- Lesson content ---------- */
+.lp-content {
+  margin-top: 14px;
+  border: 1px solid #e3e6d9;
+  border-radius: 16px;
+  background-color: #fffef8;
+}
+
+.lp-section {
+  padding: 22px 21px;
+  border-bottom: 1px solid #e7eadf;
+}
+
+.lp-section:last-child {
+  border-bottom: 0;
+}
+
+.lp-section__kicker {
+  color: #7a8e67;
+  font-family: var(--font-latin);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.lp-section__title {
+  margin: 3px 0 12px;
+  color: var(--ink);
+  font-size: 1.28rem;
+  line-height: 1.4;
+}
+
+.lp-section p {
+  color: var(--muted);
+  font-size: 0.84rem;
+  line-height: 1.85;
+}
+
+.lp-section strong {
+  color: var(--ink);
+}
+
+.lp-formula {
+  margin: 10px 0;
+  padding: 11px 13px;
+  border-left: 3px solid #a7b98c;
+  border-radius: 0 8px 8px 0;
+  background-color: #f2f3e7;
+  color: var(--ink);
+  font-family: var(--font-latin);
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.55;
+}
+
+.lp-formula span {
+  display: block;
+  color: var(--muted);
+  font-size: 0.68rem;
+  font-weight: 500;
+}
+
+.lp-subsection {
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px solid #e7eadf;
+}
+
+.lp-subsection__num {
+  color: #7a8e67;
+  font-family: var(--font-latin);
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.lp-subsection h3 {
+  margin: 3px 0 8px;
+  color: var(--ink);
+  font-size: 1.05rem;
+  line-height: 1.45;
+}
+
+.lp-worked {
+  margin-top: 12px;
+  padding: 12px 13px;
+  border: 1px solid #e3e6d9;
+  border-radius: 10px;
+  background-color: #fbfbf2;
+}
+
+.lp-worked__title {
+  color: var(--ink) !important;
+  font-weight: 700;
+}
+
+.lp-worked p:last-child {
+  margin-top: 7px;
+}
+
+.lp-note {
+  margin-top: 12px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background-color: #e8eddc;
+  color: var(--ink);
+  font-size: 0.82rem;
+  line-height: 1.75;
+}
+
+.lp-practice ol {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding-left: 22px;
+}
+
+.lp-practice li {
+  padding: 10px 12px;
+  border: 1px solid #e3e6d9;
+  border-radius: 10px;
+  background-color: #fbfbf2;
+}
+
+.lp-practice details {
+  margin-top: 7px;
+}
+
+.lp-practice summary {
+  width: fit-content;
+  color: var(--ink);
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.lp-practice details p {
+  margin-top: 7px;
+}
+
 /* ---------- Quiz ---------- */
 .lp-quiz {
   margin-top: 14px;

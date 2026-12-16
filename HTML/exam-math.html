@@ -39,18 +39,10 @@
       <h2 class="lp-side__subject">វិញ្ញាសាគណិតវិទ្យា</h2>
 
       <nav class="lp-side__nav" aria-label="ឆ្នាំវិញ្ញាសា">
-        <details class="lp-group">
+        <details class="lp-group" open>
           <summary class="lp-group__head">
             <span class="lp-group__roman">I.</span>
             <span class="lp-group__name">បាក់ឌុប ឆ្នាំ 2015</span>
-            <span class="lp-group__chev" aria-hidden="true"></span>
-          </summary>
-        </details>
-
-        <details class="lp-group" open>
-          <summary class="lp-group__head">
-            <span class="lp-group__roman">II.</span>
-            <span class="lp-group__name">បាក់ឌុប ឆ្នាំ 2016</span>
             <span class="lp-group__chev" aria-hidden="true"></span>
           </summary>
           <ul class="lp-group__list" role="list">
@@ -68,6 +60,28 @@
             </li>
           </ul>
         </details>
+
+        <details class="lp-group" open>
+          <summary class="lp-group__head">
+            <span class="lp-group__roman">II.</span>
+            <span class="lp-group__name">បាក់ឌុប ឆ្នាំ 2016</span>
+            <span class="lp-group__chev" aria-hidden="true"></span>
+          </summary>
+          <ul class="lp-group__list" role="list">
+            <li>
+              <a class="lp-sub lp-sub--active" href="exam-math.html" aria-current="page">
+                <span class="lp-sub__num">2.1</span>
+                <span>វិញ្ញាសា</span>
+              </a>
+            </li>
+            <li>
+              <a class="lp-sub" href="#exam-solutions">
+                <span class="lp-sub__num">2.2</span>
+                <span>កំណែ</span>
+              </a>
+            </li>
+          </ul>
+        </details>
       </nav>
     </aside>
 
@@ -80,64 +94,260 @@
               <span aria-hidden="true">/</span>
               <span>ថ្នាក់ទី ១២</span>
             </p>
-            <h1 class="ex-hero__title" id="exam-title">វិញ្ញាសា</h1>
+            <h1 class="ex-hero__title" id="exam-title">វិញ្ញាសា — ទំព័រ 125</h1>
           </div>
-          <span class="ex-hero__badge">គំរូសម្រាប់ហាត់</span>
+          <span class="ex-hero__badge">បាក់ឌុប 2016</span>
         </div>
 
         <ol class="ex-questions" role="list">
           <li class="ex-q">
-            <span class="ex-q__num">01</span>
+            <span class="ex-q__num">I</span>
             <div class="ex-q__body">
               <h2 class="ex-q__title">លីមីត</h2>
               <p class="ex-q__desc">គណនាលីមីតខាងក្រោម៖</p>
-              <p class="ex-q__formula">lim [(x² − 9)/(x − 3)] <span class="ex-q__when">នៅពេល</span> x → 3</p>
+              <div class="ex-problems">
+                <p class="ex-q__formula">a. lim <span class="ex-q__when">x→1</span> (√(x² − 1) + 3x)</p>
+                <p class="ex-q__formula">b. lim <span class="ex-q__when">x→0</span> (e<sup>4x</sup> − 1)/(e<sup>x</sup> − 1)</p>
+                <p class="ex-q__formula">c. lim <span class="ex-q__when">x→2</span> (2 − √(x + 2))/(x³ − 8)</p>
+                <p class="ex-q__formula">d. lim <span class="ex-q__when">x→π/3</span> (x − π/3)/(sin x − √3 cos x)</p>
+              </div>
             </div>
           </li>
+
           <li class="ex-q">
-            <span class="ex-q__num">02</span>
+            <span class="ex-q__num">II</span>
             <div class="ex-q__body">
-              <h2 class="ex-q__title">ដេរីវេ</h2>
-              <p class="ex-q__desc">រកដេរីវេនៃអនុគមន៍ខាងក្រោម៖</p>
-              <p class="ex-q__formula">f(x) = x³ − 3x + 2</p>
+              <h2 class="ex-q__title">ចំនួនគត់ និងចំនួនបែបអនុគមន៍</h2>
+              <p class="ex-q__desc">
+                គេអោយអនុគមន៍ f(x) = (2n + 1) និងចំណុច (4n − 1) បង្កើតជាលំដាប់ចំនួនពិត 4n។
+                ចូរកំណត់តម្លៃ n ដែលធ្វើឲ្យសមីការមានចម្លើយពិត និងមិនពិត។
+              </p>
+              <div class="ex-choices">
+                <p>A. តម្លៃ n ចែកដាច់នឹង (4n − 1)</p>
+                <p>B. តម្លៃ n មិនចែកដាច់នឹង (4n − 1)</p>
+                <p>C. តម្លៃ n ជាចំនួនគត់សម្រាប់ចម្លើយទាំងអស់</p>
+              </div>
+            </div>
+          </li>
+
+          <li class="ex-q">
+            <span class="ex-q__num">III</span>
+            <div class="ex-q__body">
+              <h2 class="ex-q__title">ចំនួនកុំផ្លិច</h2>
+              <p class="ex-q__desc">គេអោយចំនួនកុំផ្លិច៖</p>
+              <div class="ex-problems">
+                <p class="ex-q__formula">z₁ = √3 − i,&nbsp;&nbsp; z₂ = 2(1 − i)</p>
+                <p class="ex-q__formula">Z = z₁/z₂ ហើយសរសេរ Z ក្នុងទម្រង់សមបុរស និងក្នុងទម្រង់ពិជគណិត។</p>
+                <p class="ex-q__formula">រកអាគុយម៉ង់នៃ z₁, z₂ និង Z។</p>
+                <p class="ex-q__formula">សរសេរ Z ជាទម្រង់ត្រីកោណមាត្រនិងសន្ទនា Z = z₁/z₂។</p>
+              </div>
+            </div>
+          </li>
+
+          <li class="ex-q">
+            <span class="ex-q__num">IV</span>
+            <div class="ex-q__body">
+              <h2 class="ex-q__title">គណនាអាំងតេក្រាល</h2>
+              <div class="ex-problems">
+                <p class="ex-q__formula">I = ∫₀¹ (x² + 2 − x³) dx</p>
+                <p class="ex-q__formula">J₁ = ∫₀¹ x/(1 + x²) dx</p>
+                <p class="ex-q__formula">J₂ = ∫₀¹ x³/(1 + x²) dx ហើយរក J₁ + J₂</p>
+                <p class="ex-q__formula">K = ∫₀^π (sin²x cos⁴x + sin⁴x cos²x) dx</p>
+              </div>
             </div>
           </li>
         </ol>
       </section>
 
-      <section class="ex-solutions" aria-labelledby="solutions-title">
+      <section class="ex-solutions ex-solutions--teaching" id="exam-solutions" aria-labelledby="solutions-title">
         <div class="ex-solutions__head">
-          <h2 class="ex-solutions__title" id="solutions-title">កំណែ</h2>
-          <p class="ex-solutions__count">០២ ចម្លើយ</p>
+          <div>
+            <p class="ex-solutions__eyebrow">ដំណោះស្រាយលម្អិត</p>
+            <h2 class="ex-solutions__title" id="solutions-title">កំណែ</h2>
+          </div>
+          <p class="ex-solutions__count">៤ ផ្នែក</p>
         </div>
 
+        <nav class="ex-solutions__nav" aria-label="ផ្នែកកំណែ">
+          <a href="#solution-i"><span>I</span> លីមីត</a>
+          <a href="#solution-ii"><span>II</span> ប្រូបាប</a>
+          <a href="#solution-iii"><span>III</span> កុំផ្លិច</a>
+          <a href="#solution-iv"><span>IV</span> អាំងតេក្រាល</a>
+        </nav>
+
         <ul class="ex-solutions__grid" role="list">
-          <li class="ex-sol">
+          <li class="ex-sol" id="solution-i">
             <div class="ex-sol__head">
-              <h3 class="ex-sol__title">លីមីត</h3>
-              <span class="ex-sol__num">01</span>
+              <h3 class="ex-sol__title"><span>I.</span> លីមីត</h3>
+              <span class="ex-sol__num">១</span>
             </div>
-            <p class="ex-sol__desc">ដាក់ភាគយកជាធលគុណ្យចុសម្រួល៖</p>
-            <p class="ex-sol__line">x² − 9 = (x − 3)(x + 3)</p>
-            <p class="ex-sol__line">(x² − 9)/(x − 3) = x + 3,&nbsp;&nbsp;x ≠ 3</p>
-            <p class="ex-sol__answer"><span>ចម្លើយ</span> 3 + 3 = 6</p>
+
+            <p class="ex-sol__step"><strong>របៀបអនុវត្ត៖</strong> ក្រៅពីចម្លើយ ចូរដាក់តម្លៃ x មុន បើបាន 0/0 ទើបសម្រួល ឬប្រើរូបមន្តពិសេស។</p>
+
+            <div class="ex-problem">
+              <p class="ex-problem__name">a. រក lim (√(x² − 1) + 3x) នៅពេល x → 1</p>
+              <p class="ex-hint"><strong>គំនិត៖</strong> ដាក់ x = 1 ដោយផ្ទាល់ ព្រោះរូបមន្តនេះមិនបង្កើតភាគចែកសូន្យទេ។</p>
+              <p class="ex-sol__line"><strong>ជំហាន 1៖</strong> ជំនួស x = 1</p>
+              <p class="ex-sol__line">√(1² − 1) + 3(1) = √0 + 3 = 0 + 3 = 3</p>
+              <p class="ex-explain">√0 = 0 ដូច្នេះមិនទាមទារដោះស្រាយ 0/0 ទេ។ គ្រាន់តែគណនាតម្លៃនីមួយៗ។</p>
+              <p class="ex-sol__answer"><span>ចម្លើយ a</span> 3</p>
+            </div>
+
+            <div class="ex-problem">
+              <p class="ex-problem__name">b. រក lim (e<sup>4x</sup> − 1)/(e<sup>x</sup> − 1) នៅពេល x → 0</p>
+              <p class="ex-hint"><strong>ត្រូវសម្គាល់៖</strong> បើដាក់ x = 0 ភាគបែង និងភាគចែកទាំងពីរខ្លីទៅ 0 ដូច្នេះយើងមានទម្រង់ 0/0។</p>
+              <p class="ex-sol__line"><strong>ជំហាន 1៖</strong> បំបែកអនុគមន៍ដោយ (4x) និង (x)</p>
+              <p class="ex-sol__line">= lim [(e<sup>4x</sup> − 1)/(4x)] · [x/(e<sup>x</sup> − 1)] · 4</p>
+              <p class="ex-sol__line"><strong>ជំហាន 2៖</strong> ប្រើរូបមន្ត lim (e<sup>kx</sup> − 1)/(kx) = 1</p>
+              <p class="ex-sol__line">កត្តាទី 1 ស្មើ 1។ កត្តាទី 2 ស្មើ 1 ព្រោះ e<sup>x</sup> − 1 ប្រមូលក៏តាម x ដែរ។</p>
+              <p class="ex-explain">ការគុណនិងចែកឲ្យ 4x និង x មិនផ្លាស់ប្តូរតម្លៃដើមទេ ព្រោះវាគ្រាន់តែជាការសរសេរតែមួយទម្រង់ទៀត។</p>
+              <p class="ex-sol__line">lim = 1 × 1 × 4 = 4</p>
+              <p class="ex-sol__answer"><span>ចម្លើយ b</span> 4</p>
+            </div>
+
+            <div class="ex-problem">
+              <p class="ex-problem__name">c. រក lim (2 − √(x + 2))/(x³ − 8) នៅពេល x → 2</p>
+            <p class="ex-sol__line">គុណនិងចែកភាគបែងដោយការរួមបញ្ចប់ (2 + √(x + 2))៖</p>
+            <p class="ex-sol__line">(2 − √(x + 2))(2 + √(x + 2)) = 4 − (x + 2) = 2 − x</p>
+            <p class="ex-sol__line">រំលាយ x³ − 8 = (x − 2)(x² + 2x + 4) ហើយ 2 − x = −(x − 2)៖</p>
+            <p class="ex-sol__line">= lim −(x − 2)/[(x − 2)(x² + 2x + 4)(2 + √(x + 2))]</p>
+            <p class="ex-sol__line">សម្រួលកត្តា (x − 2) រួចដាក់ x = 2៖</p>
+            <p class="ex-sol__line">= −1/[12 · 4] = −1/48</p>
+            <p class="ex-explain">យើងមិនមែនដាក់ x = 2 មុនបំបែករូបមន្តទេ។ ចាំសម្រួលកត្តា (x − 2) សិន បន្ទាប់មកដាក់តម្លៃ 2។</p>
+            <p class="ex-sol__answer"><span>ចម្លើយ c</span> −1/48</p>
+            </div>
+
+            <div class="ex-problem">
+              <p class="ex-problem__name">d. រក lim (x − π/3)/(sin x − √3 cos x) នៅពេល x → π/3</p>
+            <p class="ex-sol__line">បម្លែង sin x − √3 cos x ដូចនេះ៖</p>
+            <p class="ex-sol__line">sin x − √3 cos x = 2 sin(x − π/3)</p>
+            <p class="ex-sol__line">ដូច្នេះ lim = lim (x − π/3)/[2 sin(x − π/3)]</p>
+            <p class="ex-sol__line">ប្រើ lim t/sin t = 1 នៅពេល t → 0:</p>
+            <p class="ex-sol__line">lim = ½</p>
+            <p class="ex-explain">យើងកំណត់ t = x − π/3។ នៅពេល x → π/3 នោះ t → 0 ហើយ sin t ≈ t គឺរូបមន្តនេះកាន់តែងាយគណនា។</p>
+            <p class="ex-sol__answer"><span>ចម្លើយ d</span> ½</p>
+            </div>
           </li>
-          <li class="ex-sol">
+
+          <li class="ex-sol" id="solution-ii">
             <div class="ex-sol__head">
-              <h3 class="ex-sol__title">ដេរីវេ</h3>
-              <span class="ex-sol__num">02</span>
+              <h3 class="ex-sol__title"><span>II.</span> ចំនួនគត់ និងប្រូបាប</h3>
+              <span class="ex-sol__num">២</span>
             </div>
-            <p class="ex-sol__desc">អនុវត្តរូបមន្តដេរីវេនៃស្វ័យគុណ៖</p>
-            <p class="ex-sol__line">(x³)′ = 3x²</p>
-            <p class="ex-sol__line">(−3x)′ = −3 និង (2)′ = 0</p>
-            <p class="ex-sol__answer"><span>ចម្លើយ</span> f′(x) = 3x² − 3</p>
+
+            <p class="ex-sol__step"><strong>ត្រូវចាប់ផ្តើម៖</strong> ប្រូបាប = ចំនួនករណីដែលត្រូវការ ÷ ចំនួនករណីសរុប</p>
+            <p class="ex-sol__step"><strong>ជំហាន 1 — កំណត់ចំនួនសរុបក្នុងប្រអប់</strong></p>
+            <p class="ex-sol__line">2n + 1 = 21 ⇒ n = 10</p>
+            <p class="ex-sol__line">2n − 1 = 19</p>
+            <p class="ex-sol__line">មានសរុប 21 + 19 = 40 ដុំ។</p>
+
+            <p class="ex-sol__step"><strong>ជំហាន 2 — គណនាចន្លោះគំរូ និងពិជគណិត</strong></p>
+            <p class="ex-sol__line">n(S) = C(40,2) = 40·39/(2·1) = 780</p>
+            <p class="ex-sol__line">អត្ថន័យ៖ ចាប់ 2 ដុំចេញពីសរុប 40 ដុំ ដោយគ្មានលំដាប់។</p>
+
+            <div class="ex-problem">
+              <p class="ex-problem__name"><strong>ករណី A៖</strong> យក ១ ដុំពីក្រុម 21 និង ១ ដុំពីក្រុម 19</p>
+              <p class="ex-hint"><strong>អ្វីដែលត្រូវរក៖</strong> ចាប់ពីក្រុមទី 1 ទឹក 21 ដាច់ 1 យ៉ាង និងពីក្រុមទី 2 ទឹក 19 ដាច់ 1 យ៉ាង។ ករណីទាំងពីរជាចំនួនគុណ។</p>
+              <p class="ex-sol__line">n(A) = C(21,1)·C(19,1) = 21·19 = 399</p>
+              <p class="ex-sol__line">P(A) = n(A)/n(S) = 399/780 = 133/260</p>
+              <p class="ex-explain">យើងប្រើ C(21,1) ព្រោះចាប់ក្រុម 21 ចេញ 1 ដុំ និង C(19,1) សម្រាប់ 1 ដុំពីក្រុម 19។ រកផលគុណព្រោះករណីទាំងពីរត្រូវកើតឡើង។</p>
+              <p class="ex-sol__answer"><span>ចម្លើយ A</span> 133/260</p>
+            </div>
+
+            <p class="ex-sol__desc"><strong>ករណី B៖</strong> គ្នា 2 ដុំទាំងអស់ពីក្រុម 19 ដុំ</p>
+            <div class="ex-problem">
+              <p class="ex-hint"><strong>អ្វីដែលត្រូវរក៖</strong> គ្មានលំដាប់ និងទាំង 2 ដុំត្រូវមកពីក្រុម 19 ដុំ។</p>
+              <p class="ex-sol__line">n(B) = C(19,2) = 19·18/(2·1) = 171</p>
+              <p class="ex-sol__line">P(B) = 171/780 = 57/260</p>
+              <p class="ex-explain">ចែក 2! ព្រោះចាប់ 2 ដុំពីក្រុមដូចគ្នា។ AB និង BA គឺជាទីតាំងដូចគ្នា មិនមែនពីរលទ្ធផលលីវទេ។</p>
+              <p class="ex-sol__answer"><span>ចម្លើយ B</span> 57/260</p>
+            </div>
+
+            <p class="ex-sol__desc"><strong>ករណី C៖</strong> គ្នា 2 ដុំដែលទាំងពីរមានពណ៌ដូចគ្នា</p>
+            <div class="ex-problem">
+              <p class="ex-hint"><strong>អ្វីដែលត្រូវរក៖</strong> ពណ៌តែមួយមាន 2 ស្ថានភាព: ទាំងពីរជាក្រុម 21 ឬទាំងពីរជាក្រុម 19។ រកផលបូកពីព្រោះជាករណីមួយ ឬមួយទៀត។</p>
+              <p class="ex-sol__line">n(C) = C(21,2) + C(19,2)</p>
+            <p class="ex-sol__line">C(21,2) = 210 និង C(19,2) = 171</p>
+            <p class="ex-sol__line">n(C) = 210 + 171 = 381</p>
+            <p class="ex-sol__line">P(C) = 381/780 = 127/260</p>
+              <p class="ex-explain">ករណីក្រុម 21 និងក្រុម 19 មិនគ្របដណ្តប់គ្នាទេ ដូច្នេះយើងបូកចំនួនករណី។</p>
+              <p class="ex-sol__answer"><span>ចម្លើយ C</span> 127/260</p>
+            </div>
+          </li>
+
+          <li class="ex-sol" id="solution-iii">
+            <div class="ex-sol__head">
+              <h3 class="ex-sol__title"><span>III.</span> ចំនួនកុំផ្លិច</h3>
+              <span class="ex-sol__num">៣</span>
+            </div>
+
+            <p class="ex-hint"><strong>រំលឹក៖</strong> i² = −1។ បញ្ចោញ i ពីភាគចែកដោយគុណនឹងចំនួនសមគូ។</p>
+            <p class="ex-sol__step"><strong>ជំហាន 1 — គណនា Z = z₁/z₂</strong></p>
+            <div class="ex-problem">
+              <p class="ex-problem__name">ចំណុចដំបូង៖ យើងចង់ដក i ចេញពីភាគចែក។</p>
+              <p class="ex-sol__line">Z = (√3 − i)/[2(1 − i)] = (√3 − i)/(2 − 2i)</p>
+            <p class="ex-sol__line">គុណភាគចែកនឹងចំនួនសមគូ (1 + i)/ (1 + i):</p>
+            <p class="ex-sol__line">Z = (√3 − i)(1 + i)/[2(1 − i)(1 + i)]</p>
+            <p class="ex-sol__line">(√3 − i)(1 + i) = √3 + 1 + i(√3 − 1)</p>
+            <p class="ex-sol__line">(1 − i)(1 + i) = 2</p>
+            <p class="ex-explain">ចំនួនសមគូ (1 + i) ធ្វើឲ្យ (1 − i)(1 + i) = 1 − i² = 2 ជាចំនួនពិត។ នេះជាដំបូងច្បាស់សម្រាប់បំបែកសមាសភាគពិត និងក្លែងក្លាយ។</p>
+            <p class="ex-sol__answer"><span>ទម្រង់ពិជគណិត</span> Z = (√3 + 1)/4 + i(√3 − 1)/4</p>
+            </div>
+
+            <p class="ex-sol__step"><strong>ជំហាន 2 — រកម៉ូឌុល និងអាគុយម៉ង់</strong></p>
+            <p class="ex-sol__line">|z₁| = √((√3)² + (−1)²) = 2, ជាមួយ arg(z₁) = −π/6</p>
+            <p class="ex-sol__line">|z₂| = √(2² + (−2)²) = 2√2, ជាមួយ arg(z₂) = −π/4</p>
+            <p class="ex-explain">ម៉ូឌុលគឺចម្ងាយរបស់ចំនួនកុំផ្លិចពីកណ្តាល។ គណនាម៉ូឌុលជាគុណ/ចែកដូចគ្នានឹងចំនួនដូចនៅលើបាតលេខស្មើ។</p>
+            <p class="ex-sol__line">|Z| = |z₁|/|z₂| = 2/(2√2) = √2/2</p>
+            <p class="ex-sol__line">arg(Z) = arg(z₁) − arg(z₂) = −π/6 − (−π/4) = π/12</p>
+
+            <p class="ex-explain">អាគុយម៉ង់គឺជ្រុងរបស់ចំនួនកុំផ្លិច។ សម្រាប់ការចែក យើងដកអាគុយម៉ង់របស់ភាគចែកចេញពីភាគបែង។</p>
+            <p class="ex-sol__answer"><span>ទម្រង់ត្រីកោណមាត្រ</span> Z = (√2/2)[cos(π/12) + i sin(π/12)]</p>
+
+            <p class="ex-sol__step"><strong>ជំហាន 3 — សន្ទនាចំនួនកុំផ្លិច Z</strong></p>
+            <p class="ex-sol__line">សន្ទនា Z ពីចំនួន a + bi គឺ Z̄ = a − bi៖</p>
+            <p class="ex-explain">ចំពោះសន្ទនា a + bi យើងរក្សា a ដដែល ហើយប្ដូរនិមិត្ត i ទៅជាប្រឆាំង។ ដូច្នេះសញ្ញានៅមុខ i ផ្លាស់ពី + ទៅ −។</p>
+            <p class="ex-sol__answer"><span>Z̄</span> (√3 + 1)/4 − i(√3 − 1)/4</p>
+          </li>
+
+          <li class="ex-sol" id="solution-iv">
+            <div class="ex-sol__head">
+              <h3 class="ex-sol__title"><span>IV.</span> គណនាអាំងតេក្រាល</h3>
+              <span class="ex-sol__num">៤</span>
+            </div>
+
+            <p class="ex-hint"><strong>រំលឹក៖</strong> អាំងតេក្រាលកំណត់ជាសំណុំតម្លៃក្រោមក្រាប។ បញ្ចេញអនុផលទៅមុខ៖ ∫x² dx = x³/3, ∫dx = x, និង ∫x³ dx = x⁴/4។</p>
+            <p class="ex-sol__step"><strong>ជំហាន 1 — គណនា I</strong></p>
+            <p class="ex-sol__line">I = ∫₀¹ (x² + 2 − x³) dx</p>
+            <p class="ex-sol__line">I = [x³/3 + 2x − x⁴/4]₀¹ = 1/3 + 2 − 1/4</p>
+            <p class="ex-explain">បន្ទាប់ពីរកអាំងទីអនុផល សមាភាគ F(1) − F(0) ប្រាប់តម្លៃសរុបពី 0 ទៅ 1។</p>
+            <p class="ex-sol__answer"><span>I</span> 25/12</p>
+
+            <p class="ex-sol__step"><strong>ជំហាន 2 — គណនា J₁ និង J₂</strong></p>
+            <p class="ex-sol__line">J₁ = ∫₀¹ x/(1 + x²) dx</p>
+            <p class="ex-explain">នេះជាការជំនួស u = 1 + x²។ ព្រោះ du = 2x dx ហើយ x dx = du/2 ដូច្នេះរក ln |u| ងាយៗ។</p>
+            <p class="ex-sol__line">ដោយ d(1 + x²) = 2x dx ដូច្នេះ J₁ = ½[ln(1 + x²)]₀¹ = ½ ln 2</p>
+            <p class="ex-sol__line">J₂ = ∫₀¹ x³/(1 + x²) dx</p>
+            <p class="ex-explain">យើងចែកពហុធា x³ ដោយ (1 + x²) ដើម្បីបំបែកជាពហុធា x លុះបន្ទាប់បូក J₁ ដែលបានរក។</p>
+            <p class="ex-sol__line">បំបែក x³/(1 + x²) = x − x/(1 + x²)</p>
+            <p class="ex-sol__line">J₂ = [x²/2 − ½ ln(1 + x²)]₀¹ = ½ − ½ ln 2</p>
+            <p class="ex-sol__answer"><span>J₁ + J₂</span> ½ ln 2 + ½ − ½ ln 2 = ½</p>
+
+            <p class="ex-sol__step"><strong>ជំហាន 3 — គណនា K</strong></p>
+            <p class="ex-sol__line">K = ∫₀^π (sin²x cos⁴x + sin⁴x cos²x) dx</p>
+            <p class="ex-sol__line">ដកកត្តាសាមញ្ញ៖ sin²x cos²x(cos²x + sin²x) = sin²x cos²x</p>
+            <p class="ex-sol__line">K = ∫₀^π sin²x cos²x dx = ¼ ∫₀^π sin²(2x) dx</p>
+            <p class="ex-explain">យើងសម្រួលកត្តា sin²x cos²x ទៅជារូបមន្ត sin²(2x) រួចប្រើ sin²a = (1 − cos 2a)/2។</p>
+            <p class="ex-sol__line">sin²(2x) = (1 − cos 4x)/2</p>
+            <p class="ex-sol__line">K = ¼ · [x/2 − sin 4x/8]₀^π = π/8</p>
+            <p class="ex-sol__answer"><span>K</span> π/8</p>
           </li>
         </ul>
       </section>
 
       <section class="ex-ref" aria-labelledby="ref-title">
-        <h2 class="ex-ref__title" id="ref-title">ឯកសារយោង</h2>
-        <p class="ex-ref__note">សំណួរ និងកំណែខាងលើជាសំណួរសម្រាប់ហាត់ មិនមែនជាវិញ្ញាសាផ្លូវការឆ្នាំ 2016 ទេ។</p>
+        <h2 class="ex-ref__title" id="ref-title">ចំណាំ</h2>
+        <p class="ex-ref__note">កំណែខាងលើពន្យល់រូបមន្ត និងជំហានគណនាសម្រាប់ផ្នែក I ទៅ IV។</p>
       </section>
     </main>
   </div>
