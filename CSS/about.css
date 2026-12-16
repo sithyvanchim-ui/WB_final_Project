@@ -1,0 +1,337 @@
+/* ==========================================================================
+   ស្វ័យសិក្សា — About page
+   Header and shell come from lessons.css and exercises.css.
+   ========================================================================== */
+
+.about-page .site-header {
+  padding: 20px 0 19px;
+}
+
+.about-page .site-footer {
+  margin-top: 14px;
+}
+
+.about-page .footer-brand {
+  font-size: 0.94rem;
+}
+
+.about-page .footer-note {
+  font-size: 0.88rem;
+}
+
+/* ---------- Hero ---------- */
+.about-hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 228px;
+  margin-top: 18px;
+  padding-left: 36px;
+  border-radius: 22px;
+  background-color: #183d35;
+  color: #fffbe8;
+  overflow: hidden;
+}
+
+.about-hero__copy {
+  min-width: 0;
+  padding: 24px 0;
+}
+
+.about-hero__eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--lime);
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.about-hero__dot {
+  flex: none;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--lime);
+}
+
+.about-hero__title {
+  margin-top: 14px;
+  color: #fffbe8;
+  font-size: 2.4rem;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: 0.035em;
+}
+
+.about-hero__lead {
+  margin-top: 12px;
+  color: #a6b8a2;
+  font-size: 0.97rem;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+.about-hero__art {
+  position: absolute;
+  top: -36px;
+  left: 651px;
+  width: 300px;
+  height: 300px;
+  pointer-events: none;
+}
+
+.about-hero__orbit {
+  display: block;
+  width: 300px;
+  height: 300px;
+}
+
+.about-hero__core {
+  position: absolute;
+  top: 85px;
+  left: 85px;
+  display: grid;
+  place-items: center;
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  background-color: var(--lime);
+}
+
+.about-hero__core img {
+  display: block;
+  width: 85px;
+  height: 85px;
+}
+
+/* ---------- Shared labels ---------- */
+.about-label {
+  color: var(--muted);
+  font-family: var(--font-latin);
+  font-size: 0.66rem;
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: 0.24em;
+  white-space: nowrap;
+}
+
+/* ---------- Purpose ---------- */
+.about-purpose {
+  display: grid;
+  grid-template-columns: 328px minmax(0, 1fr);
+  align-items: start;
+  margin-top: 46px;
+}
+
+.about-purpose__title {
+  margin-top: 9px;
+  color: var(--ink);
+  font-size: 1.7rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.about-purpose__text {
+  max-width: 486px;
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 1.03rem;
+  font-weight: 400;
+  line-height: 1.75;
+}
+
+/* ---------- Study tools ---------- */
+.about-tools {
+  margin-top: 47px;
+}
+
+.about-tools__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.about-tools__title {
+  color: var(--ink);
+  font-size: 1.55rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.about-tools__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.about-tool {
+  --tool-bg: #f1edcf;
+  --tool-accent: #9f8f55;
+
+  display: flex;
+  flex-direction: column;
+  min-height: 128px;
+  padding: 15px 14px;
+  border-radius: 14px;
+  background-color: var(--tool-bg);
+}
+
+.about-tool--lesson {
+  --tool-bg: #f1edcf;
+  --tool-accent: #9f8f55;
+}
+
+.about-tool--exercise {
+  --tool-bg: #e0ece4;
+  --tool-accent: #6e8e83;
+}
+
+.about-tool--exam {
+  --tool-bg: #e4eaf4;
+  --tool-accent: #7a8baa;
+}
+
+.about-tool--test {
+  --tool-bg: #f2e4dc;
+  --tool-accent: #a17869;
+}
+
+.about-tool__num {
+  color: var(--tool-accent);
+  font-family: var(--font-latin);
+  font-size: 0.6rem;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0.07em;
+}
+
+.about-tool__name {
+  margin-top: 12px;
+  color: var(--ink);
+  font-size: 1.1rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.about-tool__desc {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 0.86rem;
+  font-weight: 400;
+  line-height: 1.6;
+  padding-right: 6px;
+}
+
+/* ---------- CTA bar ---------- */
+.about-cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  height: 65px;
+  margin-top: 20px;
+  padding: 0 20px;
+  border-radius: 16px;
+  background-color: #e8ecd9;
+}
+
+.about-cta__quote {
+  color: var(--ink);
+  font-size: 1.23rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.about-cta__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  height: 48px;
+  padding: 0 24px 0 28px;
+  border-radius: 999px;
+  background-color: var(--ink);
+  color: #fbf9ee;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.25s var(--ease-out), transform 0.25s var(--ease-out);
+}
+
+.about-cta__btn img {
+  display: block;
+  flex: none;
+  width: 14px;
+  height: 14px;
+}
+
+.about-cta__btn:hover {
+  background-color: var(--ink-hover);
+  transform: translateY(-1px);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+  .about-hero {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 28px 28px 0;
+  }
+
+  .about-hero__copy {
+    padding: 0 0 8px;
+  }
+
+  .about-hero__art {
+    position: relative;
+    top: auto;
+    left: auto;
+    align-self: center;
+    margin: 0 auto -40px;
+    zoom: 0.8;
+  }
+
+  .about-purpose {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 14px;
+  }
+
+  .about-tools__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .about-hero {
+    margin-top: 16px;
+    border-radius: 20px;
+  }
+
+  .about-hero__title {
+    font-size: 1.6rem;
+    line-height: 1.35;
+  }
+
+  .about-hero__art {
+    zoom: 0.62;
+  }
+
+  .about-tools__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .about-tool {
+    min-height: 0;
+  }
+
+  .about-cta {
+    height: auto;
+    flex-wrap: wrap;
+    padding: 16px 18px;
+  }
+}

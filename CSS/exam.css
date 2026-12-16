@@ -1,0 +1,368 @@
+/* ==========================================================================
+   ស្វ័យសិក្សា — Exam page
+   Builds on lesson.css (header, sidebar frame, main column).
+   ========================================================================== */
+
+.exam-page .lp-main {
+  padding-top: 21px;
+}
+
+/* ---------- Sidebar accordion ---------- */
+.lp-group + .lp-group {
+  margin-top: 9px;
+}
+
+.lp-group__head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 31px;
+  padding: 0 10px 0 7px;
+  border-radius: 8px;
+  color: var(--ink);
+  cursor: pointer;
+  list-style: none;
+  transition: background-color 0.25s var(--ease-out);
+}
+
+.lp-group__head::-webkit-details-marker {
+  display: none;
+}
+
+.lp-group__head:hover {
+  background-color: rgba(24, 61, 53, 0.06);
+}
+
+.lp-group[open] > .lp-group__head {
+  background-color: #e2eacf;
+}
+
+.lp-group__head:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
+.lp-group__roman {
+  flex: none;
+  font-family: var(--font-latin);
+  font-size: 0.7rem;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.lp-group__name {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+.lp-group__chev {
+  flex: none;
+  width: 6px;
+  height: 6px;
+  margin-right: 2px;
+  border-right: 1.5px solid var(--ink);
+  border-bottom: 1.5px solid var(--ink);
+  transform: rotate(-45deg);
+  transition: transform 0.25s var(--ease-out);
+}
+
+.lp-group[open] > .lp-group__head .lp-group__chev {
+  transform: translateY(-2px) rotate(45deg);
+}
+
+.lp-group__list {
+  margin-top: 6px;
+  padding-left: 13px;
+}
+
+.lp-group__list li + li {
+  margin-top: 3px;
+}
+
+.lp-sub {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 28px;
+  padding: 0 8px;
+  border-radius: 8px;
+  color: var(--ink);
+  font-size: 0.74rem;
+  font-weight: 500;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.lp-sub:hover {
+  background-color: rgba(24, 61, 53, 0.06);
+}
+
+.lp-sub__num {
+  width: 14px;
+  font-family: var(--font-latin);
+  font-size: 0.66rem;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.lp-sub--active {
+  font-weight: 700;
+}
+
+/* ---------- Hero head ---------- */
+.ex-hero__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 19px 21px 16px;
+  background-color: var(--ink);
+  color: #fffbe8;
+}
+
+.ex-hero__crumb {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #b6d6a4;
+  font-size: 0.7rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.ex-hero__title {
+  margin-top: 4px;
+  color: #fffbe8;
+  font-size: 1.7rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.ex-hero__badge {
+  flex: none;
+  padding: 4px 9px 5px;
+  border-radius: 999px;
+  background-color: #e5ef9b;
+  color: var(--ink);
+  font-size: 0.64rem;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+/* ---------- Questions ---------- */
+.ex-hero {
+  overflow: hidden;
+}
+
+.ex-questions {
+  margin: 0;
+  padding: 16px 19px 8px;
+  background-color: #fffef8;
+}
+
+.ex-q {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr);
+  gap: 13px;
+  padding: 12px 0;
+  border-top: 1px solid rgba(24, 61, 53, 0.1);
+}
+
+.ex-q:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.ex-q__num {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 26px;
+  border-radius: 8px;
+  background-color: #e5ead4;
+  color: var(--ink);
+  font-family: var(--font-latin);
+  font-size: 0.66rem;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.ex-q__title {
+  color: var(--ink);
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.ex-q__desc {
+  margin-top: 2px;
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.ex-q__formula {
+  margin-top: 6px;
+  color: #2d4a42;
+  font-family: var(--font-latin);
+  font-size: 0.82rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.ex-q__when {
+  margin-left: 4px;
+  color: var(--muted);
+  font-family: var(--font-khmer);
+  font-size: 0.8rem;
+}
+
+/* ---------- Solutions ---------- */
+.ex-solutions {
+  margin-top: 16px;
+  padding: 18px 19px 10px;
+  border-radius: 16px;
+  background-color: #e9eddc;
+}
+
+.ex-solutions__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.ex-solutions__title {
+  color: var(--ink);
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.ex-solutions__count {
+  color: var(--muted);
+  font-size: 0.72rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.ex-solutions__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 11px;
+  margin-top: 10px;
+}
+
+.ex-sol {
+  padding: 12px 11px 10px;
+  border-radius: 14px;
+  background-color: #fffef8;
+}
+
+.ex-sol__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ex-sol__title {
+  color: var(--ink);
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.ex-sol__num {
+  color: var(--muted);
+  font-family: var(--font-latin);
+  font-size: 0.62rem;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.ex-sol__desc {
+  margin-top: 3px;
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.ex-sol__line {
+  margin-top: 3px;
+  color: #2d4a42;
+  font-family: var(--font-latin);
+  font-size: 0.8rem;
+  font-weight: 500;
+  line-height: 1.45;
+}
+
+.ex-sol__answer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 25px;
+  margin-top: 2px;
+  padding: 0 10px;
+  border-radius: 8px;
+  background-color: #e9edd5;
+  color: var(--ink);
+  font-family: var(--font-latin);
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.ex-sol__answer span {
+  font-family: var(--font-khmer);
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+/* ---------- Reference note ---------- */
+.ex-ref {
+  margin-top: 20px;
+  padding-top: 14px;
+  border-top: 1px solid #e3e6d9;
+}
+
+.ex-ref__title {
+  color: var(--ink);
+  font-size: 0.85rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.ex-ref__note {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 0.64rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 720px) {
+  .ex-hero__head {
+    flex-wrap: wrap;
+    padding: 16px 18px;
+  }
+
+  .ex-questions {
+    padding: 12px 18px 16px;
+  }
+
+  .ex-solutions {
+    padding: 16px 14px 12px;
+  }
+
+  .ex-solutions__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

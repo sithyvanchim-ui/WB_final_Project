@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" fill="none" role="img" aria-label="ស្វ័យសិក្សា">
+  <rect width="40" height="40" rx="12" fill="#183D35"/>
+  <g stroke="#E5EF9B" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M11 13.4c3.2-1 6.1-.5 9 1.7 2.9-2.2 5.8-2.7 9-1.7v13.4c-3.2-1-6.1-.5-9 1.7-2.9-2.2-5.8-2.6-9-1.7V13.4Z"/>
+    <path d="M20 15.1v13.4"/>
+  </g>
+</svg>

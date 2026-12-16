@@ -1,0 +1,76 @@
+/* ==========================================================================
+   ស្វ័យសិក្សា — Tests page
+   Navy hero with a countdown dial. Everything else comes from
+   style.css, lessons.css and exercises.css.
+   ========================================================================== */
+
+.test-page .test-hero {
+  position: relative;
+  background-color: #263c52;
+}
+
+.test-hero__art {
+  position: absolute;
+  top: -11.5px;
+  left: 646.5px;
+  width: 280px;
+  height: 240px;
+  pointer-events: none;
+}
+
+.test-hero__dial {
+  display: block;
+  width: 280px;
+  height: 240px;
+}
+
+.test-hero__core {
+  position: absolute;
+  top: 55px;
+  left: 75px;
+  display: grid;
+  place-items: center;
+  align-content: center;
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  background-color: #ddeba8;
+  color: #263c52;
+  text-align: center;
+}
+
+.test-hero__time {
+  display: block;
+  font-family: var(--font-latin);
+  font-size: 2.4rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.test-hero__label {
+  display: block;
+  margin-top: 6px;
+  font-family: var(--font-latin);
+  font-size: 0.56rem;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: 0.14em;
+}
+
+@media (max-width: 900px) {
+  .test-hero__art {
+    position: relative;
+    top: auto;
+    left: auto;
+    justify-self: center;
+    margin: 0 auto;
+    zoom: 0.9;
+  }
+}
+
+@media (max-width: 640px) {
+  .test-hero__art {
+    zoom: 0.72;
+  }
+}

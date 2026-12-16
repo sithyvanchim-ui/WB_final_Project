@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="156" height="125" viewBox="0 0 156 125" fill="none">
+  <path d="M20.0 16V101M31.8 16V101M43.6 16V101M55.4 16V101M67.2 16V101M79.0 16V101M90.8 16V101M102.6 16V101M114.4 16V101M126.2 16V101M138.0 16V101M20 16.0H138M20 28.1H138M20 40.3H138M20 52.4H138M20 64.6H138M20 76.7H138M20 88.9H138M20 101.0H138" stroke="#183D35" stroke-opacity=".1" stroke-width="1"/>
+  <path d="M80 47V101M20 47H80" stroke="#5B6D63" stroke-opacity=".5" stroke-width="1" stroke-dasharray="2 2.5"/>
+  <path d="M31 97 110 18" stroke="#2F6B5C" stroke-width="1.6" stroke-linecap="round"/>
+  <circle cx="80" cy="47" r="4" fill="#FFFEF8" stroke="#2F6B5C" stroke-width="1.5"/>
+</svg>

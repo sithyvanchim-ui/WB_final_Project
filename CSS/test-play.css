@@ -1,0 +1,346 @@
+/* ==========================================================================
+   ស្វ័យសិក្សា — Test-in-progress page
+   Header and sidebar come from lesson.css.
+   ========================================================================== */
+
+.tp-main {
+  min-width: 0;
+  padding: 26px 25px 0 21px;
+}
+
+.tp-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 468px) 139px;
+  align-items: start;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+/* ---------- Question card ---------- */
+.tp-card {
+  overflow: hidden;
+  border-radius: 16px;
+  background-color: #fffef1;
+}
+
+.tp-card__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 21px;
+  background-color: #263c52;
+  color: #fffbe8;
+}
+
+.tp-card__eyebrow {
+  color: #bfd7a9;
+  font-family: var(--font-latin);
+  font-size: 0.56rem;
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: 0.2em;
+}
+
+.tp-card__title {
+  margin-top: 3px;
+  color: #fffbe8;
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.tp-card__progress {
+  flex: none;
+  padding: 5px 12px 6px;
+  border-radius: 999px;
+  background-color: rgba(255, 255, 255, 0.13);
+  color: #e8ecdd;
+  font-size: 0.68rem;
+  font-weight: 500;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.tp-card__body {
+  padding: 20px 20px 16px;
+}
+
+.tp-question {
+  color: var(--ink);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.tp-formula {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  height: 61px;
+  margin-top: 12px;
+  padding: 0 16px;
+  border-radius: 12px;
+  background-color: #eef1f5;
+  color: #263c52;
+}
+
+.tp-formula__lim {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  font-family: var(--font-latin);
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.tp-formula__lim span {
+  margin-top: 3px;
+  font-size: 0.5rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+}
+
+.tp-formula__frac {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: var(--font-latin);
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.tp-formula__frac span:first-child {
+  padding: 0 4px 3px;
+  border-bottom: 1.5px solid #263c52;
+}
+
+.tp-formula__frac span:last-child {
+  padding: 3px 4px 0;
+}
+
+.tp-label {
+  margin-top: 13px;
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.tp-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px;
+  margin: 5px 0 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+
+.tp-option {
+  position: relative;
+  display: grid;
+  grid-template-columns: 18px minmax(0, 1fr) 12px;
+  align-items: center;
+  gap: 10px;
+  height: 32px;
+  padding: 0 12px 0 9px;
+  border: 1px solid #e2e6dc;
+  border-radius: 10px;
+  background-color: #fafbf6;
+  color: var(--ink);
+  cursor: pointer;
+  transition: border-color 0.25s var(--ease-out), background-color 0.25s var(--ease-out);
+}
+
+.tp-option:hover {
+  border-color: rgba(24, 61, 53, 0.3);
+}
+
+.tp-option:has(.tp-option__input:checked) {
+  border-color: var(--ink);
+  background-color: #eef3e8;
+}
+
+.tp-option:has(.tp-option__input:focus-visible) {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
+.tp-option__input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.tp-option__key {
+  display: grid;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background-color: #e8ece2;
+  font-family: var(--font-latin);
+  font-size: 0.56rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.tp-option__text {
+  font-family: var(--font-latin);
+  font-size: 0.95rem;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.tp-option__dot {
+  width: 12px;
+  height: 12px;
+  border: 1.5px solid rgba(24, 61, 53, 0.4);
+  border-radius: 50%;
+  background-color: transparent;
+}
+
+.tp-option:has(.tp-option__input:checked) .tp-option__dot {
+  border-color: var(--ink);
+  background-color: var(--ink);
+  box-shadow: inset 0 0 0 2px #eef3e8;
+}
+
+/* ---------- Footer / buttons ---------- */
+.tp-card__foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 11px 16px 11px 20px;
+  border-top: 1px solid #e7eadf;
+  background-color: #fbfaf4;
+}
+
+.tp-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 28px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color 0.25s var(--ease-out), transform 0.25s var(--ease-out);
+}
+
+.tp-btn img {
+  display: block;
+  width: 12px;
+  height: 12px;
+}
+
+.tp-btn--ghost {
+  background-color: #eef1e8;
+  color: var(--ink);
+}
+
+.tp-btn--ghost img {
+  transform: rotate(180deg);
+}
+
+.tp-btn--ghost:hover {
+  background-color: #e3e9da;
+}
+
+.tp-btn--primary {
+  padding: 0 14px 0 14px;
+  background-color: #263c52;
+  color: #fbf9ee;
+}
+
+.tp-btn--primary:hover {
+  background-color: #33506b;
+  transform: translateY(-1px);
+}
+
+/* ---------- Timer ---------- */
+.tp-timer {
+  padding: 14px 12px 13px;
+  border-radius: 16px;
+  background-color: #e8eedc;
+  color: var(--ink);
+}
+
+.tp-timer__head {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.tp-timer__head img {
+  display: block;
+  flex: none;
+  width: 14px;
+  height: 14px;
+}
+
+.tp-timer__title {
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+.tp-timer__time {
+  margin-top: 8px;
+  color: #263c52;
+  font-family: var(--font-latin);
+  font-size: 1.95rem;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+}
+
+.tp-timer__bar {
+  display: block;
+  height: 2px;
+  margin-top: 6px;
+  background-color: #73906a;
+}
+
+.tp-timer__total {
+  margin-top: 9px;
+  color: var(--muted);
+  font-size: 0.62rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 760px) {
+  .tp-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .tp-timer {
+    max-width: 260px;
+  }
+}
+
+@media (max-width: 720px) {
+  .tp-main {
+    padding: 18px 18px 28px;
+  }
+
+  .tp-card__head {
+    flex-wrap: wrap;
+  }
+
+  .tp-options {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

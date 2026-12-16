@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ស្វ័យសិក្សា — គណិតវិទ្យា ថ្នាក់ទី ១២ មេរៀន ១.១ លីមីតនៃអនុគមន៍។">
+  <meta name="theme-color" content="#F7F5ED">
+  <title>លីមីតនៃអនុគមន៍ — គណិតវិទ្យា ថ្នាក់ទី ១២</title>
+
+  <link rel="icon" type="image/svg+xml" href="../IMG/logo-mark.svg">
+  <link rel="preload" href="../CSS/fonts/kantumruy-pro-khmer.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../CSS/style.css">
+  <link rel="stylesheet" href="../CSS/lesson.css">
+</head>
+<body id="top" class="lesson-page">
+  <a class="skip-link" href="#lesson-main">រំលងទៅមាតិកាសំខាន់</a>
+
+  <header class="lp-header">
+    <a class="lp-brand" href="index.html" aria-label="ស្វ័យសិក្សា — ទំព័រដើម">
+      <img src="../IMG/logo-mark.svg" width="28" height="28" alt="">
+      <span>ស្វ័យសិក្សា</span>
+    </a>
+
+    <form class="lp-search" role="search" action="#" method="get">
+      <label class="visually-hidden" for="lesson-search">ស្វែងរកមេរៀន</label>
+      <input class="lp-search__input" id="lesson-search" type="search" name="q" placeholder="ស្វែងរកមេរៀន...">
+      <img class="lp-search__icon" src="../IMG/icon-search.svg" width="16" height="16" alt="">
+    </form>
+
+    <button class="lp-menu" type="button" aria-label="ម៉ឺនុយ">
+      <img src="../IMG/icon-menu.svg" width="16" height="12" alt="">
+    </button>
+  </header>
+
+  <div class="lp-layout">
+    <aside class="lp-side" aria-label="មាតិកាមេរៀន">
+      <p class="lp-side__grade">ថ្នាក់ទី ១២</p>
+      <h2 class="lp-side__subject">គណិតវិទ្យា</h2>
+
+      <nav class="lp-side__nav" aria-label="មេរៀនគណិតវិទ្យា">
+        <p class="lp-side__chapter"><span>I.</span> លីមីត</p>
+        <ul class="lp-side__list" role="list">
+          <li>
+            <a class="lp-side__item lp-side__item--active" href="lesson.html" aria-current="page">
+              <span class="lp-side__num">1.1</span>
+              <span>លីមីតនៃអនុគមន៍</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main class="lp-main" id="lesson-main">
+      <section class="lp-hero" aria-labelledby="lesson-title">
+        <div class="lp-hero__head">
+          <p class="lp-hero__crumb">
+            <a href="#">គណិតវិទ្យា</a>
+            <span aria-hidden="true">/</span>
+            <span>មេរៀន 1.1</span>
+          </p>
+          <h1 class="lp-hero__title" id="lesson-title">លីមីតនៃអនុគមន៍</h1>
+        </div>
+
+        <div class="lp-hero__body">
+          <div class="lp-hero__text">
+            <p class="lp-hero__desc">លីមីតជាតម្លៃដែលអនុគមន៍ខិតទៅរក នៅពេល x ខិតទៅរកតម្លៃណាមួយ។</p>
+
+            <div class="lp-example">
+              <p class="lp-example__label">ឧទាហរណ៍</p>
+              <p class="lp-example__formula">lim (x² − 4)/(x − 2) = lim (x + 2) = 4</p>
+              <p class="lp-example__cond">x → 2,&nbsp;&nbsp;&nbsp;x ≠ 2</p>
+            </div>
+          </div>
+
+          <figure class="lp-graph">
+            <img src="../IMG/lesson-graph.svg" width="156" height="125" alt="ក្រាហ្វ y = x + 2 ដែល x ≠ 2">
+            <figcaption class="lp-graph__caption">y = x + 2,&nbsp;&nbsp;&nbsp;x ≠ 2</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="lp-quiz" aria-labelledby="quiz-title">
+        <div class="lp-quiz__head">
+          <h2 class="lp-quiz__title" id="quiz-title">សំណួរខ្លី</h2>
+          <span class="lp-quiz__badge">QUIZ 01</span>
+        </div>
+
+        <p class="lp-quiz__question">រកតម្លៃលីមីត៖ lim (x² − 9)/(x − 3),&nbsp;&nbsp;x → 3</p>
+
+        <ul class="lp-quiz__options" role="list">
+          <li><button class="lp-option" type="button"><span class="lp-option__key">A</span><span class="lp-option__value">3</span></button></li>
+          <li><button class="lp-option" type="button"><span class="lp-option__key">B</span><span class="lp-option__value">6</span></button></li>
+          <li><button class="lp-option" type="button"><span class="lp-option__key">C</span><span class="lp-option__value">9</span></button></li>
+        </ul>
+      </section>
+
+      <section class="lp-more" aria-labelledby="more-title">
+        <h2 class="lp-more__title" id="more-title">សម្រាប់ការសិក្សាបន្ថែម</h2>
+
+        <ul class="lp-more__grid" role="list">
+          <li>
+            <a class="lp-more__card lp-more__card--summary" href="#">
+              <span class="lp-more__name">សង្ខេប</span>
+              <img src="../IMG/icon-arrow-ink.svg" width="14" height="14" alt="">
+              <span class="lp-more__desc">ចងក្រងនិយមន័យ និងគន្លឹះ ក្នុងការគណនាលីមីត។</span>
+            </a>
+          </li>
+          <li>
+            <a class="lp-more__card lp-more__card--read" href="#">
+              <span class="lp-more__name">អានបន្ថែម</span>
+              <img src="../IMG/icon-arrow-ink.svg" width="14" height="14" alt="">
+              <span class="lp-more__desc">ស្វែងយល់ពីលីមីត ខាងឆ្វេង និងខាងស្ដាំ។</span>
+            </a>
+          </li>
+          <li>
+            <a class="lp-more__card lp-more__card--exercise" href="#">
+              <span class="lp-more__name">លំហាត់</span>
+              <img src="../IMG/icon-arrow-ink.svg" width="14" height="14" alt="">
+              <span class="lp-more__desc">អនុវត្តការគណនាលីមីត ដោយការដាក់ងាកក្ដា។</span>
+            </a>
+          </li>
+        </ul>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,187 @@
+/* ==========================================================================
+   ស្វ័យសិក្សា — Exams page
+   Only the hero illustration is specific here; the rest comes from
+   style.css, lessons.css and exercises.css.
+   ========================================================================== */
+
+.exam-page .exercise-hero {
+  position: relative;
+}
+
+.exam-hero__art {
+  position: absolute;
+  top: 0;
+  left: 640px;
+  width: 240px;
+  height: 100%;
+  pointer-events: none;
+}
+
+.exam-hero__ring {
+  position: absolute;
+  left: 65.5px;
+  top: 20.5px;
+  width: 177px;
+  height: 177px;
+  border: 1px solid rgba(229, 239, 155, 0.3);
+  border-radius: 50%;
+}
+
+.exam-hero__back {
+  position: absolute;
+  left: 93px;
+  top: 60px;
+  width: 124px;
+  height: 140px;
+  border: 1px solid rgba(229, 239, 155, 0.25);
+  border-radius: 14px;
+  background-color: #2d5547;
+  transform: rotate(12deg);
+}
+
+.exam-hero__paper {
+  position: absolute;
+  left: 86px;
+  top: 39px;
+  width: 128px;
+  height: 146px;
+  border-radius: 12px;
+  background-color: #eef1d8;
+  transform: rotate(-7deg);
+}
+
+.exam-paper__title {
+  position: absolute;
+  left: 15px;
+  top: 15px;
+  color: var(--ink);
+  font-size: 0.97rem;
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.exam-paper__grade {
+  position: absolute;
+  left: 19px;
+  top: 41px;
+  color: #4f6b5f;
+  font-family: var(--font-latin);
+  font-size: 0.5rem;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: 0.12em;
+  white-space: nowrap;
+}
+
+.exam-paper__row {
+  position: absolute;
+  width: 80px;
+  height: 9px;
+}
+
+.exam-paper__row--1 {
+  left: 16px;
+  top: 61px;
+}
+
+.exam-paper__row--2 {
+  left: 19px;
+  top: 80px;
+}
+
+.exam-paper__row--3 {
+  left: 22px;
+  top: 100px;
+}
+
+.exam-paper__box {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 9px;
+  height: 9px;
+  border: 1px solid rgba(24, 61, 53, 0.45);
+  border-radius: 2px;
+}
+
+.exam-paper__line {
+  position: absolute;
+  left: 19px;
+  top: 4px;
+  height: 1px;
+  background-color: rgba(24, 61, 53, 0.4);
+}
+
+.exam-paper__row--1 .exam-paper__line {
+  width: 68px;
+}
+
+.exam-paper__row--2 .exam-paper__line {
+  width: 56px;
+}
+
+.exam-paper__row--3 .exam-paper__line {
+  width: 62px;
+}
+
+.exam-hero__dot {
+  position: absolute;
+  left: 228px;
+  top: 46px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--lime);
+}
+
+.exam-hero__plus {
+  position: absolute;
+  left: 51.5px;
+  top: 147.5px;
+  width: 10px;
+  height: 10px;
+}
+
+.exam-hero__plus::before,
+.exam-hero__plus::after {
+  content: "";
+  position: absolute;
+  background-color: #a9c993;
+}
+
+.exam-hero__plus::before {
+  left: 0;
+  top: 4.5px;
+  width: 10px;
+  height: 1px;
+}
+
+.exam-hero__plus::after {
+  left: 4.5px;
+  top: 0;
+  width: 1px;
+  height: 10px;
+}
+
+@media (max-width: 900px) {
+  .exam-page .exercise-hero {
+    padding-bottom: 28px;
+  }
+
+  .exam-hero__art {
+    position: relative;
+    top: auto;
+    left: auto;
+    justify-self: center;
+    height: 218px;
+    margin: 0 auto;
+    zoom: 0.9;
+  }
+}
+
+@media (max-width: 640px) {
+  .exam-hero__art {
+    zoom: 0.72;
+  }
+}

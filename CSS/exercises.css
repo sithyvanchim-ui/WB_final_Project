@@ -1,0 +1,348 @@
+/* ==========================================================================
+   ស្វ័យសិក្សា — Exercises page
+   Builds on style.css (tokens, brand, footer) and lessons.css (nav, cards).
+   ========================================================================== */
+
+/* ---------- Header bar (full-bleed border) ---------- */
+.subject-page .top-bar {
+  border-bottom: 1px solid #eaebe1;
+  box-shadow: 0 1px 0 #edede4;
+}
+
+.subject-page .site-header {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 24px;
+  padding: 17px 0 18px;
+}
+
+.subject-page .site-nav {
+  margin-right: 0;
+}
+
+.subject-page .site-nav__link--active,
+.subject-page .site-nav__link--active:hover {
+  margin: 0 15px;
+  padding: 2px 14px 0;
+  font-size: 1.02rem;
+}
+
+.menu-btn {
+  justify-self: end;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  border: 1px solid rgba(24, 61, 53, 0.16);
+  border-radius: 12px;
+  background-color: #fffef8;
+  cursor: pointer;
+  transition: background-color 0.25s var(--ease-out), border-color 0.25s var(--ease-out);
+}
+
+.menu-btn img {
+  display: block;
+  width: 16px;
+  height: 12px;
+}
+
+.menu-btn:hover {
+  border-color: rgba(18, 63, 54, 0.36);
+  background-color: #f3f5ea;
+}
+
+/* ---------- Hero banner ---------- */
+.exercise-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  min-height: 218px;
+  margin-top: 18px;
+  padding: 0 70px 0 37px;
+  border-radius: 22px;
+  background-color: #183d35;
+  color: #fffbe8;
+  overflow: hidden;
+}
+
+.exercise-hero__copy {
+  min-width: 0;
+  padding: 24px 0;
+}
+
+.exercise-hero__eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  color: var(--lime);
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.exercise-hero__dot {
+  flex: none;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--lime);
+}
+
+.exercise-hero__title {
+  margin-top: 16px;
+  color: #fffbe8;
+  font-size: 2.45rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.exercise-hero__lead {
+  margin-top: 14px;
+  color: #a8bba4;
+  font-size: 1.1rem;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+.exercise-hero__art {
+  position: relative;
+  align-self: start;
+  width: 248px;
+  height: 165px;
+  margin-top: 24px;
+}
+
+.exercise-hero__grid {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: block;
+  width: 247px;
+  height: 165px;
+}
+
+.exercise-hero__chip {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 40px;
+  padding: 0 12px 0 13px;
+  border-radius: 10px;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.exercise-hero__chip--1 {
+  top: 12px;
+  left: 34px;
+  width: 188px;
+  background-color: #e5ef9b;
+}
+
+.exercise-hero__chip--2 {
+  top: 61px;
+  left: 56px;
+  width: 171px;
+  background-color: #dfe8ce;
+}
+
+.exercise-hero__chip--3 {
+  top: 110px;
+  left: 78px;
+  width: 171px;
+  background-color: #a9c993;
+}
+
+.exercise-hero__num {
+  display: inline-grid;
+  place-items: center;
+  height: 17px;
+  min-width: 24px;
+  padding: 0 4px;
+  border-radius: 6px;
+  background-color: rgba(24, 61, 53, 0.12);
+  font-family: var(--font-latin);
+  font-size: 0.6rem;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0.04em;
+}
+
+.exercise-hero__label {
+  flex: 1 1 auto;
+  font-size: 0.84rem;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.exercise-hero__chip img {
+  display: block;
+  flex: none;
+  width: 12px;
+  height: 12px;
+}
+
+/* ---------- Subject cards ---------- */
+.subject-page .lesson-grid {
+  gap: 14px;
+  margin-top: 23px;
+}
+
+.subject-page .lesson-card {
+  height: 173px;
+}
+
+.subject-page .lesson-card__info {
+  margin-top: 26px;
+}
+
+.subject-page .lesson-card__name {
+  margin-top: 6px;
+}
+
+.lesson-card__desc {
+  margin-top: 13px;
+  color: #56695f;
+  font-size: 0.8rem;
+  font-weight: 500;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.subject-page .lesson-card__btn {
+  margin-top: 4px;
+  padding: 0 14px 1px 12px;
+}
+
+.subject-page .lesson-card--math .lesson-card__art {
+  width: 141px;
+  margin-right: 7px;
+  transform: none;
+}
+
+.subject-page .lesson-card--physics .lesson-card__art {
+  width: 158px;
+  margin-right: 4px;
+  transform: none;
+}
+
+.subject-page .lesson-card--chemistry .lesson-card__art {
+  width: 150px;
+  margin-right: -2px;
+  transform: translateY(4px);
+}
+
+.subject-page .lesson-card--biology .lesson-card__art {
+  width: 124px;
+  margin-right: 20px;
+  transform: none;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+  .exercise-hero {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 28px 28px 30px;
+  }
+
+  .exercise-hero__art {
+    justify-self: center;
+    margin-top: 0;
+    zoom: 0.9;
+  }
+
+  .subject-page .lesson-card--math .lesson-card__art,
+  .subject-page .lesson-card--physics .lesson-card__art {
+    width: 118px;
+  }
+
+  .subject-page .lesson-card--chemistry .lesson-card__art {
+    width: 118px;
+  }
+
+  .subject-page .lesson-card--biology .lesson-card__art {
+    width: 104px;
+  }
+}
+
+@media (max-width: 640px) {
+  .subject-page .site-header {
+    grid-template-columns: 1fr auto;
+    row-gap: 12px;
+    padding: 18px 0 16px;
+  }
+
+  .subject-page .site-nav {
+    grid-column: 1 / -1;
+    order: 3;
+    width: 100%;
+    margin: 0;
+    justify-content: space-between;
+  }
+
+  .subject-page .site-nav__link--active,
+  .subject-page .site-nav__link--active:hover {
+    margin: 0;
+  }
+
+  .menu-btn {
+    width: 36px;
+    height: 36px;
+  }
+
+  .exercise-hero {
+    padding: 24px 22px 26px;
+    border-radius: 20px;
+  }
+
+  .exercise-hero__title {
+    margin-top: 14px;
+    font-size: 1.9rem;
+    line-height: 1.3;
+  }
+
+  .exercise-hero__lead {
+    margin-top: 10px;
+    font-size: 0.9rem;
+  }
+
+  .exercise-hero__art {
+    zoom: 0.72;
+  }
+
+  .subject-page .lesson-grid {
+    margin-top: 16px;
+  }
+
+  .subject-page .lesson-card .lesson-card__art {
+    width: auto;
+    height: 72px;
+    margin-right: 0;
+    transform: none;
+  }
+
+  .subject-page .lesson-card__info {
+    margin-top: 0;
+    align-self: center;
+  }
+
+  .subject-page .lesson-card__name {
+    margin-top: 4px;
+  }
+
+  .subject-page .lesson-card__btn {
+    margin-top: 8px;
+  }
+
+  .lesson-card__desc {
+    margin-top: 6px;
+  }
+
+  .subject-page .lesson-card {
+    height: auto;
+    min-height: 120px;
+  }
+}

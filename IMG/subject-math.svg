@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="56" height="54" viewBox="0 0 56 54" fill="none">
+  <!-- graph paper -->
+  <g stroke="#D5C48F" stroke-opacity=".6" stroke-width="0.7">
+    <path d="M9 4v48M15 4v48M21 4v48M33 4v48M39 4v48M45 4v48"/>
+    <path d="M3 10h48M3 16h48M3 22h48M3 28h48M3 34h48M3 46h48"/>
+  </g>
+  <rect x="3" y="4" width="48" height="48" stroke="#CDBB86" stroke-opacity=".8" stroke-width="0.9"/>
+
+  <!-- axes -->
+  <g stroke="#B09A5C" stroke-linecap="round">
+    <path d="M0 40h51" stroke-width="1.2"/>
+    <path d="M27 0v54" stroke-width="1.2"/>
+  </g>
+
+  <!-- parabola through the origin -->
+  <path d="M4 10Q27 70 50 10" stroke="#A89152" stroke-width="1.35" stroke-linecap="round"/>
+
+  <!-- marked points -->
+  <circle cx="27" cy="40" r="1.7" fill="#A89152"/>
+  <circle cx="13" cy="28.8" r="1.7" fill="#A89152"/>
+  <circle cx="41" cy="28.8" r="1.7" fill="#A89152"/>
+</svg>

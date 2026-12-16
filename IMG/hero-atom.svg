@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="260" viewBox="0 0 400 260" fill="none">
+  <!-- three crossing orbits -->
+  <g stroke="#CFDCB8" stroke-opacity=".38" stroke-width="1.35">
+    <ellipse cx="200" cy="130" rx="153.9" ry="63.9" transform="rotate(26.7 200 130)"/>
+    <ellipse cx="200" cy="130" rx="153.9" ry="63.9" transform="rotate(-26.7 200 130)"/>
+    <ellipse cx="200" cy="130" rx="112" ry="63" transform="rotate(90 200 130)"/>
+  </g>
+
+  <!-- dotted inner orbit -->
+  <ellipse cx="200" cy="130" rx="94" ry="94" stroke="#D4E0B9" stroke-opacity=".52" stroke-width="1.6" stroke-dasharray="0.1 5.8" stroke-linecap="round"/>
+
+  <!-- plus accents -->
+  <g stroke="#D8E2C4" stroke-opacity=".52" stroke-width="1.4" stroke-linecap="round">
+    <path d="M73.5 72.9v18.2M64.4 82h18.2"/>
+    <path d="M318.6 175v14.6M311.3 182.3h14.6"/>
+  </g>
+
+  <!-- electrons -->
+  <circle cx="83.8" cy="178" r="4.4" fill="#F2EDD8"/>
+  <circle cx="199.4" cy="225.5" r="4.2" fill="#F2EDD8"/>
+  <circle cx="333.8" cy="71.6" r="6.6" fill="#E5EF9B"/>
+  <circle cx="331.6" cy="69.3" r="1.8" fill="#F7FADF" opacity=".85"/>
+</svg>
