@@ -61,7 +61,6 @@ const quiz = [
 const keys = ["A", "B", "C", "D"];
 const answers = new Array(quiz.length).fill(null);
 let current = 0;
-let remaining = 15 * 60;
 let submitted = false;
 
 const progress = document.getElementById("test-progress");
@@ -71,7 +70,6 @@ const formula = document.getElementById("test-formula");
 const options = document.getElementById("test-options");
 const back = document.getElementById("test-back");
 const next = document.getElementById("test-next");
-const timer = document.querySelector(".tp-timer__time");
 const result = document.getElementById("test-result");
 const questionList = document.getElementById("test-question-list");
 const progressBar = document.getElementById("test-progress-bar");
@@ -126,6 +124,7 @@ function renderQuestionList() {
 
     button.addEventListener("click", () => {
       if (!submitted) {
+        window.TestTimer?.start();
         current = index;
         renderQuestion();
       }
@@ -136,6 +135,7 @@ function renderQuestionList() {
 
 options.addEventListener("change", event => {
   if (event.target.matches(".tp-option__input")) {
+    window.TestTimer?.start();
     answers[current] = Number(event.target.value);
     renderQuestionList();
   }
@@ -171,6 +171,7 @@ next.addEventListener("click", () => {
 
 function finishQuiz() {
   submitted = true;
+  window.TestTimer?.stop();
   const score = answers.reduce((total, answer, index) => total + (answer === quiz[index].answer ? 1 : 0), 0);
   const percentage = Math.round((score / quiz.length) * 100);
 
@@ -191,17 +192,5 @@ function finishQuiz() {
     button.disabled = true;
   });
 }
-
-const timerInterval = setInterval(() => {
-  remaining -= 1;
-  const minutes = Math.floor(remaining / 60);
-  const seconds = remaining % 60;
-  timer.textContent = `${String(minutes).padStart(2, "0")}:${String(seconds).padStart(2, "0")}`;
-
-  if (remaining <= 0) {
-    clearInterval(timerInterval);
-    finishQuiz();
-  }
-}, 1000);
 
 renderQuestion();

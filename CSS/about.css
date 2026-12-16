@@ -24,9 +24,9 @@
   position: relative;
   display: flex;
   align-items: center;
-  min-height: 228px;
+  min-height: 284px;
   margin-top: 18px;
-  padding-left: 36px;
+  padding: 38px 330px 38px 46px;
   border-radius: 22px;
   background-color: #183d35;
   color: #fffbe8;
@@ -59,7 +59,8 @@
 .about-hero__title {
   margin-top: 14px;
   color: #fffbe8;
-  font-size: 2.4rem;
+  max-width: 620px;
+  font-size: 2.65rem;
   font-weight: 700;
   line-height: 1.3;
   letter-spacing: 0.035em;
@@ -75,8 +76,9 @@
 
 .about-hero__art {
   position: absolute;
-  top: -36px;
-  left: 651px;
+  top: -8px;
+  right: 26px;
+  left: auto;
   width: 300px;
   height: 300px;
   pointer-events: none;
@@ -121,8 +123,13 @@
 .about-purpose {
   display: grid;
   grid-template-columns: 328px minmax(0, 1fr);
-  align-items: start;
-  margin-top: 46px;
+  align-items: center;
+  min-height: 132px;
+  margin-top: 34px;
+  padding: 22px 28px;
+  border: 1px solid #e1e5d7;
+  border-radius: 16px;
+  background-color: #fffef8;
 }
 
 .about-purpose__title {
@@ -134,7 +141,7 @@
 }
 
 .about-purpose__text {
-  max-width: 486px;
+  max-width: 520px;
   margin-top: 8px;
   color: var(--muted);
   font-size: 1.03rem;
@@ -144,7 +151,7 @@
 
 /* ---------- Study tools ---------- */
 .about-tools {
-  margin-top: 47px;
+  margin-top: 38px;
 }
 
 .about-tools__head {
@@ -164,7 +171,7 @@
 .about-tools__grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 15px;
+  gap: 12px;
   margin-top: 10px;
 }
 
@@ -172,12 +179,14 @@
   --tool-bg: #f1edcf;
   --tool-accent: #9f8f55;
 
+  position: relative;
   display: flex;
   flex-direction: column;
-  min-height: 128px;
-  padding: 15px 14px;
+  min-height: 176px;
+  padding: 18px 16px;
   border-radius: 14px;
   background-color: var(--tool-bg);
+  box-shadow: inset 0 -3px 0 var(--tool-accent);
 }
 
 .about-tool--lesson {
@@ -212,7 +221,7 @@
 .about-tool__name {
   margin-top: 12px;
   color: var(--ink);
-  font-size: 1.1rem;
+  font-size: 1.14rem;
   font-weight: 700;
   line-height: 1.3;
 }
@@ -232,8 +241,8 @@
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  height: 65px;
-  margin-top: 20px;
+  min-height: 74px;
+  margin-top: 16px;
   padding: 0 20px;
   border-radius: 16px;
   background-color: #e8ecd9;
@@ -250,7 +259,7 @@
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  height: 48px;
+  min-height: 48px;
   padding: 0 24px 0 28px;
   border-radius: 999px;
   background-color: var(--ink);
@@ -278,6 +287,8 @@
 /* ---------- Responsive ---------- */
 @media (max-width: 900px) {
   .about-hero {
+    min-height: 360px;
+    padding: 32px 28px 0;
     flex-direction: column;
     align-items: flex-start;
     padding: 28px 28px 0;
@@ -298,6 +309,7 @@
 
   .about-purpose {
     grid-template-columns: minmax(0, 1fr);
+    padding: 18px;
     row-gap: 14px;
   }
 
@@ -308,6 +320,7 @@
 
 @media (max-width: 640px) {
   .about-hero {
+    min-height: 400px;
     margin-top: 16px;
     border-radius: 20px;
   }
@@ -326,12 +339,13 @@
   }
 
   .about-tool {
-    min-height: 0;
+    min-height: 150px;
   }
 
   .about-cta {
-    height: auto;
-    flex-wrap: wrap;
+    min-height: 74px;
+    flex-direction: column;
+    align-items: flex-start;
     padding: 16px 18px;
   }
 }

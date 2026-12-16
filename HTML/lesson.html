@@ -27,9 +27,34 @@
       <img class="lp-search__icon" src="../IMG/icon-search.svg" width="16" height="16" alt="">
     </form>
 
-    <button class="lp-menu" type="button" aria-label="ម៉ឺនុយ">
-      <img src="../IMG/icon-menu.svg" width="16" height="12" alt="">
-    </button>
+    <div class="lp-menu-wrap">
+      <button class="lp-menu" type="button" aria-label="បើកម៉ឺនុយ" aria-expanded="false" aria-controls="lp-menu-panel">
+        <img src="../IMG/icon-menu.svg" width="16" height="12" alt="">
+      </button>
+
+      <nav class="lp-menu-panel" id="lp-menu-panel" aria-label="ម៉ឺនុយចម្បង" hidden>
+        <a class="lp-menu-link lp-menu-link--active" href="lessons.html" aria-current="page">
+          <span>មេរៀន</span>
+          <span aria-hidden="true">01</span>
+        </a>
+        <a class="lp-menu-link" href="exercises.html">
+          <span>លំហាត់</span>
+          <span aria-hidden="true">02</span>
+        </a>
+        <a class="lp-menu-link" href="exams.html">
+          <span>វិញ្ញាសា</span>
+          <span aria-hidden="true">03</span>
+        </a>
+        <a class="lp-menu-link" href="tests.html">
+          <span>តេស្ត</span>
+          <span aria-hidden="true">04</span>
+        </a>
+        <a class="lp-menu-link" href="about.html">
+          <span>អំពីយើង</span>
+          <span aria-hidden="true">05</span>
+        </a>
+      </nav>
+    </div>
   </header>
 
   <div class="lp-layout">
@@ -274,5 +299,8 @@
       </section>
     </main>
   </div>
+  <script src="../JS/lesson-search.js"></script>
+  <script src="../JS/lesson-quiz.js"></script>
+  <script src="../JS/lesson-menu.js"></script>
 </body>
 </html>

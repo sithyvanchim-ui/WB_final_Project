@@ -1,0 +1,60 @@
+/* Shared menu wrapper and popover used on all app-style pages. */
+.page-menu-wrap {
+  position: relative;
+  justify-self: end;
+}
+
+.page-menu-panel {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  z-index: 100;
+  display: flex;
+  width: 190px;
+  flex-direction: column;
+  gap: 3px;
+  padding: 7px;
+  border: 1px solid #dde3d2;
+  border-radius: 12px;
+  background-color: #fffef8;
+  box-shadow: 0 18px 32px -18px rgba(24, 61, 53, 0.55);
+}
+
+.page-menu-panel[hidden] {
+  display: none;
+}
+
+.page-menu-link {
+  display: flex;
+  min-height: 38px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 10px;
+  border-radius: 8px;
+  color: var(--ink);
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.page-menu-link span:last-child {
+  color: var(--muted);
+  font-family: var(--font-latin);
+  font-size: 0.58rem;
+}
+
+.page-menu-link:hover,
+.page-menu-link:focus-visible,
+.page-menu-link--active {
+  background-color: #edf1e3;
+  outline: none;
+}
+
+/* Keep popovers inside narrow screens. */
+@media (max-width: 720px) {
+  .page-menu-panel {
+    position: fixed;
+    top: 64px;
+    right: 18px;
+  }
+}
